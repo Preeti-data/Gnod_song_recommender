@@ -1,8 +1,10 @@
-streamlit
-pandas==2.3.3
-requests
-numpy==1.26.4
-scikit-learn==1.3.2
-# Not imported in app.py. scikit-learn needs it to load the K-Means model.
-# Pinned so Streamlit Cloud installs a prebuilt file instead of compiling SciPy.
-scipy==1.13.1
+# Streamlit app
+streamlit>=1.30
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+requests>=2.31
+
+# Notebooks
+matplotlib>=3.7
+notebook>=7.0
