@@ -84,9 +84,7 @@ The app was tested with Streamlit 1.68, pandas 3.0, scikit-learn 1.9 and Python 
 ├── data/
 │   └── gnod_songs.csv               1,000 songs with audio features
 ├── notebooks/
-│   ├── 01_data_collection.ipynb     collect the songs and audio features
-│   ├── 02_clustering_methods.ipynb  K-Means, hierarchical clustering, DBSCAN
-│   └── 03_clustering_metrics.ipynb  metrics, model comparison, recommender, hit rate
+│    └── 01_data_collection_and_Mode1-comparison.ipynb     collect the dataset and compare different models 
 └── presentation/
     └── gnod_technical_review.pptx
 ```
